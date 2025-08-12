@@ -1,0 +1,33 @@
+---------------
+Problematica:
+El usuario quiere saber si puede entrar a una discoteca segun su edad
+
+-----------------------------
+Algoritmo:
+1. Solicitar al usuario que ingrese su edad
+2. Definir que rango a partir de que rango de edad puede entrar o no a la discoteca
+3. Indicar de acuero al punto 1 si puede o no ingresar
+
+--------------------------------
+Pseudocodigo
+
+Inicio del programa
+    //Paso 1: solicitar entrada al usuario
+    Mostrar mensaje: "Por favor ingrese su edad"
+    Definir variable palabra_ingresada con la lectura de entrada
+
+    //Paso 2: revisar si el numero es mayor, menor o mayor o igual a 18
+    Definir la variable numero_entero y asignar si es mayor, menor o mayor o igual  
+    Si edad >= 18 entonces
+        asingar a las vairable permitido que sea verdadero
+    sino
+        asingar a las vairable permitido que sea falso
+    Fin si
+
+    //Paso 3: mostrar al usuario el resultado
+    Mostrar mensaje: 
+    Si permitido es verdadero mostrar mensaje: "La persona puede ingresar a la discoteca"
+    Sino mostrar mensajes: "la persona no puede ingresar a la discoteca"
+    Fin si
+
+Fin del programa
